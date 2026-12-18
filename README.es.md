@@ -1,5 +1,7 @@
 # Kit de desarrollo Gridzen 0.7.3
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-immurray-gridzen-developer-kit-9e8f0784/badge.svg)](https://www.tensorblock.co/mcp/servers/github-immurray-gridzen-developer-kit-9e8f0784)
+
 [Integración directa o GridZen: evalúe su tarea](docs/verification-evaluation.md#español) · [Preparación y costes](https://gridzen.ai/console/learn?lang=es&source=developer_kit#decision-fit)
 
 [Plan por verificación y requisitos de activación](https://gridzen.ai/console/quote?lang=es) · [JSON](https://gridzen.ai/console/api/commercial/options)

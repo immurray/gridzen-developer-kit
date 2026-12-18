@@ -1,5 +1,7 @@
 # Gridzen Developer Kit 0.7.3
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-immurray-gridzen-developer-kit-9e8f0784/badge.svg)](https://www.tensorblock.co/mcp/servers/github-immurray-gridzen-developer-kit-9e8f0784)
+
 The hosted developer interface supports Vietnamese alongside English, Spanish and Simplified Chinese: https://gridzen.ai/developers/?lang=vi . UI language does not enable live checks or country coverage. See [UI language maintenance](docs/multilingual-ui.md).
 
 [Choose direct integration or GridZen for your task](docs/verification-evaluation.md#english) · [Production and cost checklist](https://gridzen.ai/console/learn?lang=en&source=developer_kit#decision-fit)

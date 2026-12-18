@@ -1,5 +1,7 @@
 # Gridzen 开发者工具包 0.7.3
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-immurray-gridzen-developer-kit-9e8f0784/badge.svg)](https://www.tensorblock.co/mcp/servers/github-immurray-gridzen-developer-kit-9e8f0784)
+
 [直连还是使用 GridZen：按任务评估](docs/verification-evaluation.md#中文) · [正式上线与费用检查](https://gridzen.ai/console/learn?lang=zh&source=developer_kit#decision-fit)
 
 [按次核验方案与开通条件](https://gridzen.ai/console/quote?lang=zh) · [JSON](https://gridzen.ai/console/api/commercial/options)
